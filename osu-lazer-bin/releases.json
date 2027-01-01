@@ -1,8 +1,8 @@
 {
   "lazer": {
     "tag": "lazer",
-    "version": "2026.1223.1",
-    "hash": "sha256-uDmFdTLuzgD3TICGO4f8knu4GDEsbgyJ2XXeD4PomT0="
+    "version": "2026.1231.0",
+    "hash": "sha256-EB1/zxVEW+QDMAZkyeWyfSmFga0vTNkjmZRFNjc04No="
   },
   "tachyon": {
     "tag": "tachyon",
